@@ -1,0 +1,5 @@
+model,tn,fp,fn,tp
+Rule: weak signal (current practice),22234,29617,1916,4675
+Logistic regression (baseline),32700,19151,2624,3967
+LightGBM,30016,21835,2046,4545
+MLP neural network (64-32),26863,24988,2433,4158

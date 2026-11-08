@@ -1,0 +1,93 @@
+circle,category,provider,n
+Andhra Pradesh,A,Airtel,650452
+Andhra Pradesh,A,BSNL,228281
+Andhra Pradesh,A,Jio,1427907
+Andhra Pradesh,A,Vi,264313
+Assam,C,Airtel,101871
+Assam,C,BSNL,3556
+Assam,C,Jio,275994
+Assam,C,Vi,52797
+Bihar,C,Airtel,523121
+Bihar,C,BSNL,14590
+Bihar,C,Jio,887918
+Bihar,C,Vi,80162
+Chennai,Metro,Airtel,173580
+Chennai,Metro,BSNL,35243
+Chennai,Metro,Jio,271976
+Chennai,Metro,Vi,107584
+Delhi,Metro,Airtel,432440
+Delhi,Metro,BSNL,197
+Delhi,Metro,Jio,1292594
+Delhi,Metro,Vi,255926
+Gujarat,A,Airtel,244984
+Gujarat,A,BSNL,12271
+Gujarat,A,Jio,1334659
+Gujarat,A,Vi,520458
+Haryana,B,Airtel,2687009
+Haryana,B,BSNL,18464
+Haryana,B,Jio,2484284
+Haryana,B,Vi,187077
+Himachal Pradesh,C,Airtel,119450
+Himachal Pradesh,C,BSNL,23337
+Himachal Pradesh,C,Jio,185723
+Himachal Pradesh,C,Vi,11852
+Jammu & Kashmir,C,Airtel,142502
+Jammu & Kashmir,C,BSNL,5609
+Jammu & Kashmir,C,Jio,132203
+Jammu & Kashmir,C,Vi,37226
+Karnataka,A,Airtel,468095
+Karnataka,A,BSNL,87664
+Karnataka,A,Jio,1010807
+Karnataka,A,Vi,208024
+Kerala,B,Airtel,484012
+Kerala,B,BSNL,171884
+Kerala,B,Jio,1340203
+Kerala,B,Vi,543948
+Kolkata,Metro,Airtel,150034
+Kolkata,Metro,BSNL,7287
+Kolkata,Metro,Jio,741813
+Kolkata,Metro,Vi,174495
+Madhya Pradesh,B,Airtel,292034
+Madhya Pradesh,B,BSNL,65742
+Madhya Pradesh,B,Jio,1396644
+Madhya Pradesh,B,Vi,374880
+Maharashtra,A,Airtel,655627
+Maharashtra,A,BSNL,141153
+Maharashtra,A,Jio,1908981
+Maharashtra,A,Vi,1031853
+Mumbai,Metro,Airtel,193836
+Mumbai,Metro,BSNL,55
+Mumbai,Metro,Jio,885471
+Mumbai,Metro,Vi,228625
+North East,C,Airtel,104525
+North East,C,BSNL,4305
+North East,C,Jio,181271
+North East,C,Vi,31897
+Orissa,C,Airtel,193394
+Orissa,C,BSNL,7523
+Orissa,C,Jio,845049
+Orissa,C,Vi,54678
+Punjab,B,Airtel,348513
+Punjab,B,BSNL,28424
+Punjab,B,Jio,813547
+Punjab,B,Vi,137543
+Rajasthan,B,Airtel,365452
+Rajasthan,B,BSNL,42059
+Rajasthan,B,Jio,1130773
+Rajasthan,B,Vi,197666
+Tamil Nadu,A,Airtel,423135
+Tamil Nadu,A,BSNL,136608
+Tamil Nadu,A,Jio,1102629
+Tamil Nadu,A,Vi,310330
+UP East,B,Airtel,1019088
+UP East,B,BSNL,39645
+UP East,B,Jio,1971392
+UP East,B,Vi,476809
+UP West,B,Airtel,381853
+UP West,B,BSNL,29478
+UP West,B,Jio,1130375
+UP West,B,Vi,324150
+West Bengal,B,Airtel,251339
+West Bengal,B,BSNL,10372
+West Bengal,B,Jio,549344
+West Bengal,B,Vi,163602

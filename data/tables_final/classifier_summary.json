@@ -1,0 +1,36 @@
+{
+ "threshold_mbps": 1.583,
+ "split": {
+  "train": {
+   "rows": 146470,
+   "years": "2018-2021",
+   "positive_rate": 0.2904417286816413
+  },
+  "val": {
+   "rows": 16303,
+   "years": "2022-2022",
+   "positive_rate": 0.17567318898362264
+  },
+  "test": {
+   "rows": 58442,
+   "years": "2023-2024",
+   "positive_rate": 0.11277848122925294
+  }
+ },
+ "lightgbm_best_iteration": 5,
+ "mlp": {
+  "epochs": 31,
+  "layers": [
+   64,
+   32
+  ],
+  "params": 4481
+ },
+ "best_model": "LightGBM",
+ "group_thresholds": {
+  "Metro": 0.49674520635444697,
+  "A": 0.5107265553349112,
+  "B": 0.510904560729553,
+  "C": 0.5043885450615954
+ }
+}

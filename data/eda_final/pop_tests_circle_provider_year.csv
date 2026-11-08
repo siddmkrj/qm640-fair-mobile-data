@@ -1,0 +1,640 @@
+circle,category,provider,year,n
+Andhra Pradesh,A,Airtel,2018,162688
+Andhra Pradesh,A,Airtel,2019,97189
+Andhra Pradesh,A,Airtel,2020,143415
+Andhra Pradesh,A,Airtel,2021,71833
+Andhra Pradesh,A,Airtel,2022,52347
+Andhra Pradesh,A,Airtel,2023,80871
+Andhra Pradesh,A,Airtel,2024,42109
+Andhra Pradesh,A,BSNL,2018,34797
+Andhra Pradesh,A,BSNL,2019,75558
+Andhra Pradesh,A,BSNL,2020,41702
+Andhra Pradesh,A,BSNL,2021,26289
+Andhra Pradesh,A,BSNL,2022,18731
+Andhra Pradesh,A,BSNL,2023,12987
+Andhra Pradesh,A,BSNL,2024,18217
+Andhra Pradesh,A,Jio,2018,518782
+Andhra Pradesh,A,Jio,2019,293272
+Andhra Pradesh,A,Jio,2020,181949
+Andhra Pradesh,A,Jio,2021,132326
+Andhra Pradesh,A,Jio,2022,115851
+Andhra Pradesh,A,Jio,2023,117840
+Andhra Pradesh,A,Jio,2024,67887
+Andhra Pradesh,A,Vi,2018,98204
+Andhra Pradesh,A,Vi,2019,83885
+Andhra Pradesh,A,Vi,2020,44492
+Andhra Pradesh,A,Vi,2021,15397
+Andhra Pradesh,A,Vi,2022,5128
+Andhra Pradesh,A,Vi,2023,9557
+Andhra Pradesh,A,Vi,2024,7650
+Assam,C,Airtel,2018,45581
+Assam,C,Airtel,2019,20628
+Assam,C,Airtel,2020,6137
+Assam,C,Airtel,2021,3960
+Assam,C,Airtel,2022,4941
+Assam,C,Airtel,2023,12998
+Assam,C,Airtel,2024,7626
+Assam,C,BSNL,2018,275
+Assam,C,BSNL,2019,72
+Assam,C,BSNL,2020,26
+Assam,C,BSNL,2021,10
+Assam,C,BSNL,2022,797
+Assam,C,BSNL,2023,1258
+Assam,C,BSNL,2024,1118
+Assam,C,Jio,2018,88430
+Assam,C,Jio,2019,63409
+Assam,C,Jio,2020,35340
+Assam,C,Jio,2021,22961
+Assam,C,Jio,2022,22870
+Assam,C,Jio,2023,24160
+Assam,C,Jio,2024,18824
+Assam,C,Vi,2018,18789
+Assam,C,Vi,2019,9744
+Assam,C,Vi,2020,7196
+Assam,C,Vi,2021,6401
+Assam,C,Vi,2022,5378
+Assam,C,Vi,2023,3418
+Assam,C,Vi,2024,1871
+Bihar,C,Airtel,2018,114856
+Bihar,C,Airtel,2019,89226
+Bihar,C,Airtel,2020,102614
+Bihar,C,Airtel,2021,58978
+Bihar,C,Airtel,2022,52099
+Bihar,C,Airtel,2023,73089
+Bihar,C,Airtel,2024,32259
+Bihar,C,BSNL,2018,58
+Bihar,C,BSNL,2019,171
+Bihar,C,BSNL,2020,64
+Bihar,C,BSNL,2021,53
+Bihar,C,BSNL,2022,3979
+Bihar,C,BSNL,2023,3200
+Bihar,C,BSNL,2024,7065
+Bihar,C,Jio,2018,366717
+Bihar,C,Jio,2019,108454
+Bihar,C,Jio,2020,61921
+Bihar,C,Jio,2021,75759
+Bihar,C,Jio,2022,78724
+Bihar,C,Jio,2023,123580
+Bihar,C,Jio,2024,72763
+Bihar,C,Vi,2018,14968
+Bihar,C,Vi,2019,13286
+Bihar,C,Vi,2020,18158
+Bihar,C,Vi,2021,11566
+Bihar,C,Vi,2022,6034
+Bihar,C,Vi,2023,11619
+Bihar,C,Vi,2024,4531
+Chennai,Metro,Airtel,2018,41449
+Chennai,Metro,Airtel,2019,24596
+Chennai,Metro,Airtel,2020,21230
+Chennai,Metro,Airtel,2021,17732
+Chennai,Metro,Airtel,2022,11734
+Chennai,Metro,Airtel,2023,34750
+Chennai,Metro,Airtel,2024,22089
+Chennai,Metro,BSNL,2018,4374
+Chennai,Metro,BSNL,2019,8349
+Chennai,Metro,BSNL,2020,10051
+Chennai,Metro,BSNL,2021,3847
+Chennai,Metro,BSNL,2022,2139
+Chennai,Metro,BSNL,2023,2878
+Chennai,Metro,BSNL,2024,3605
+Chennai,Metro,Jio,2018,98686
+Chennai,Metro,Jio,2019,51072
+Chennai,Metro,Jio,2020,31894
+Chennai,Metro,Jio,2021,30004
+Chennai,Metro,Jio,2022,18090
+Chennai,Metro,Jio,2023,9390
+Chennai,Metro,Jio,2024,32840
+Chennai,Metro,Vi,2018,51443
+Chennai,Metro,Vi,2019,21164
+Chennai,Metro,Vi,2020,14234
+Chennai,Metro,Vi,2021,8166
+Chennai,Metro,Vi,2022,5973
+Chennai,Metro,Vi,2023,4139
+Chennai,Metro,Vi,2024,2465
+Delhi,Metro,Airtel,2018,136432
+Delhi,Metro,Airtel,2019,70360
+Delhi,Metro,Airtel,2020,64514
+Delhi,Metro,Airtel,2021,30904
+Delhi,Metro,Airtel,2022,36372
+Delhi,Metro,Airtel,2023,63072
+Delhi,Metro,Airtel,2024,30786
+Delhi,Metro,BSNL,2018,7
+Delhi,Metro,BSNL,2019,6
+Delhi,Metro,BSNL,2021,24
+Delhi,Metro,BSNL,2022,160
+Delhi,Metro,Jio,2018,340156
+Delhi,Metro,Jio,2019,425201
+Delhi,Metro,Jio,2020,180434
+Delhi,Metro,Jio,2021,90709
+Delhi,Metro,Jio,2022,87362
+Delhi,Metro,Jio,2023,99735
+Delhi,Metro,Jio,2024,68997
+Delhi,Metro,Vi,2018,98187
+Delhi,Metro,Vi,2019,60566
+Delhi,Metro,Vi,2020,39673
+Delhi,Metro,Vi,2021,23964
+Delhi,Metro,Vi,2022,14011
+Delhi,Metro,Vi,2023,12860
+Delhi,Metro,Vi,2024,6665
+Gujarat,A,Airtel,2018,62442
+Gujarat,A,Airtel,2019,40687
+Gujarat,A,Airtel,2020,40998
+Gujarat,A,Airtel,2021,27665
+Gujarat,A,Airtel,2022,19718
+Gujarat,A,Airtel,2023,30997
+Gujarat,A,Airtel,2024,22477
+Gujarat,A,BSNL,2018,66
+Gujarat,A,BSNL,2019,235
+Gujarat,A,BSNL,2020,265
+Gujarat,A,BSNL,2021,60
+Gujarat,A,BSNL,2022,3101
+Gujarat,A,BSNL,2023,2938
+Gujarat,A,BSNL,2024,5606
+Gujarat,A,Jio,2018,526921
+Gujarat,A,Jio,2019,268469
+Gujarat,A,Jio,2020,170093
+Gujarat,A,Jio,2021,99210
+Gujarat,A,Jio,2022,63929
+Gujarat,A,Jio,2023,125677
+Gujarat,A,Jio,2024,80360
+Gujarat,A,Vi,2018,190384
+Gujarat,A,Vi,2019,140474
+Gujarat,A,Vi,2020,63276
+Gujarat,A,Vi,2021,34585
+Gujarat,A,Vi,2022,26770
+Gujarat,A,Vi,2023,42520
+Gujarat,A,Vi,2024,22449
+Haryana,B,Airtel,2018,48518
+Haryana,B,Airtel,2019,49575
+Haryana,B,Airtel,2020,42695
+Haryana,B,Airtel,2021,13060
+Haryana,B,Airtel,2022,141527
+Haryana,B,Airtel,2023,1621859
+Haryana,B,Airtel,2024,769775
+Haryana,B,BSNL,2018,18
+Haryana,B,BSNL,2019,53
+Haryana,B,BSNL,2020,30
+Haryana,B,BSNL,2021,1909
+Haryana,B,BSNL,2022,3320
+Haryana,B,BSNL,2023,5158
+Haryana,B,BSNL,2024,7976
+Haryana,B,Jio,2018,131524
+Haryana,B,Jio,2019,88860
+Haryana,B,Jio,2020,57409
+Haryana,B,Jio,2021,42369
+Haryana,B,Jio,2022,130943
+Haryana,B,Jio,2023,1403683
+Haryana,B,Jio,2024,629496
+Haryana,B,Vi,2018,99495
+Haryana,B,Vi,2019,50868
+Haryana,B,Vi,2020,13066
+Haryana,B,Vi,2021,6553
+Haryana,B,Vi,2022,5568
+Haryana,B,Vi,2023,8026
+Haryana,B,Vi,2024,3501
+Himachal Pradesh,C,Airtel,2018,52347
+Himachal Pradesh,C,Airtel,2019,31289
+Himachal Pradesh,C,Airtel,2020,12609
+Himachal Pradesh,C,Airtel,2021,6218
+Himachal Pradesh,C,Airtel,2022,3356
+Himachal Pradesh,C,Airtel,2023,9032
+Himachal Pradesh,C,Airtel,2024,4599
+Himachal Pradesh,C,BSNL,2018,36
+Himachal Pradesh,C,BSNL,2019,50
+Himachal Pradesh,C,BSNL,2020,285
+Himachal Pradesh,C,BSNL,2021,3471
+Himachal Pradesh,C,BSNL,2022,7048
+Himachal Pradesh,C,BSNL,2023,3279
+Himachal Pradesh,C,BSNL,2024,9168
+Himachal Pradesh,C,Jio,2018,69301
+Himachal Pradesh,C,Jio,2019,37108
+Himachal Pradesh,C,Jio,2020,22201
+Himachal Pradesh,C,Jio,2021,13131
+Himachal Pradesh,C,Jio,2022,8631
+Himachal Pradesh,C,Jio,2023,17204
+Himachal Pradesh,C,Jio,2024,18147
+Himachal Pradesh,C,Vi,2018,4349
+Himachal Pradesh,C,Vi,2019,2597
+Himachal Pradesh,C,Vi,2020,1683
+Himachal Pradesh,C,Vi,2021,1103
+Himachal Pradesh,C,Vi,2022,1117
+Himachal Pradesh,C,Vi,2023,638
+Himachal Pradesh,C,Vi,2024,365
+Jammu & Kashmir,C,Airtel,2018,99834
+Jammu & Kashmir,C,Airtel,2019,9619
+Jammu & Kashmir,C,Airtel,2020,5473
+Jammu & Kashmir,C,Airtel,2021,10420
+Jammu & Kashmir,C,Airtel,2022,4392
+Jammu & Kashmir,C,Airtel,2023,9547
+Jammu & Kashmir,C,Airtel,2024,3217
+Jammu & Kashmir,C,BSNL,2018,59
+Jammu & Kashmir,C,BSNL,2019,85
+Jammu & Kashmir,C,BSNL,2020,22
+Jammu & Kashmir,C,BSNL,2021,881
+Jammu & Kashmir,C,BSNL,2022,1711
+Jammu & Kashmir,C,BSNL,2023,1431
+Jammu & Kashmir,C,BSNL,2024,1420
+Jammu & Kashmir,C,Jio,2018,60541
+Jammu & Kashmir,C,Jio,2019,29999
+Jammu & Kashmir,C,Jio,2020,11927
+Jammu & Kashmir,C,Jio,2021,9531
+Jammu & Kashmir,C,Jio,2022,4392
+Jammu & Kashmir,C,Jio,2023,10163
+Jammu & Kashmir,C,Jio,2024,5650
+Jammu & Kashmir,C,Vi,2018,12683
+Jammu & Kashmir,C,Vi,2019,12538
+Jammu & Kashmir,C,Vi,2020,3970
+Jammu & Kashmir,C,Vi,2021,3231
+Jammu & Kashmir,C,Vi,2022,4447
+Jammu & Kashmir,C,Vi,2023,259
+Jammu & Kashmir,C,Vi,2024,98
+Karnataka,A,Airtel,2018,122844
+Karnataka,A,Airtel,2019,87734
+Karnataka,A,Airtel,2020,91695
+Karnataka,A,Airtel,2021,46296
+Karnataka,A,Airtel,2022,32938
+Karnataka,A,Airtel,2023,58142
+Karnataka,A,Airtel,2024,28446
+Karnataka,A,BSNL,2018,18906
+Karnataka,A,BSNL,2019,27946
+Karnataka,A,BSNL,2020,18501
+Karnataka,A,BSNL,2021,7762
+Karnataka,A,BSNL,2022,6142
+Karnataka,A,BSNL,2023,3029
+Karnataka,A,BSNL,2024,5378
+Karnataka,A,Jio,2018,280316
+Karnataka,A,Jio,2019,268592
+Karnataka,A,Jio,2020,119661
+Karnataka,A,Jio,2021,89730
+Karnataka,A,Jio,2022,69509
+Karnataka,A,Jio,2023,115221
+Karnataka,A,Jio,2024,67778
+Karnataka,A,Vi,2018,82448
+Karnataka,A,Vi,2019,55937
+Karnataka,A,Vi,2020,30109
+Karnataka,A,Vi,2021,17204
+Karnataka,A,Vi,2022,9513
+Karnataka,A,Vi,2023,7743
+Karnataka,A,Vi,2024,5070
+Kerala,B,Airtel,2018,67268
+Kerala,B,Airtel,2019,59340
+Kerala,B,Airtel,2020,126678
+Kerala,B,Airtel,2021,69707
+Kerala,B,Airtel,2022,41809
+Kerala,B,Airtel,2023,75967
+Kerala,B,Airtel,2024,43243
+Kerala,B,BSNL,2018,29733
+Kerala,B,BSNL,2019,48191
+Kerala,B,BSNL,2020,42596
+Kerala,B,BSNL,2021,19121
+Kerala,B,BSNL,2022,8383
+Kerala,B,BSNL,2023,10342
+Kerala,B,BSNL,2024,13518
+Kerala,B,Jio,2018,290651
+Kerala,B,Jio,2019,280239
+Kerala,B,Jio,2020,230728
+Kerala,B,Jio,2021,159878
+Kerala,B,Jio,2022,98984
+Kerala,B,Jio,2023,166674
+Kerala,B,Jio,2024,113049
+Kerala,B,Vi,2018,184874
+Kerala,B,Vi,2019,143948
+Kerala,B,Vi,2020,80428
+Kerala,B,Vi,2021,52382
+Kerala,B,Vi,2022,22175
+Kerala,B,Vi,2023,34530
+Kerala,B,Vi,2024,25611
+Kolkata,Metro,Airtel,2018,43723
+Kolkata,Metro,Airtel,2019,23469
+Kolkata,Metro,Airtel,2020,27779
+Kolkata,Metro,Airtel,2021,14211
+Kolkata,Metro,Airtel,2022,11866
+Kolkata,Metro,Airtel,2023,18596
+Kolkata,Metro,Airtel,2024,10390
+Kolkata,Metro,BSNL,2018,50
+Kolkata,Metro,BSNL,2019,67
+Kolkata,Metro,BSNL,2020,12
+Kolkata,Metro,BSNL,2021,12
+Kolkata,Metro,BSNL,2022,1675
+Kolkata,Metro,BSNL,2023,1377
+Kolkata,Metro,BSNL,2024,4094
+Kolkata,Metro,Jio,2018,247104
+Kolkata,Metro,Jio,2019,159309
+Kolkata,Metro,Jio,2020,80828
+Kolkata,Metro,Jio,2021,64463
+Kolkata,Metro,Jio,2022,41385
+Kolkata,Metro,Jio,2023,84724
+Kolkata,Metro,Jio,2024,64000
+Kolkata,Metro,Vi,2018,41143
+Kolkata,Metro,Vi,2019,35198
+Kolkata,Metro,Vi,2020,31153
+Kolkata,Metro,Vi,2021,20951
+Kolkata,Metro,Vi,2022,11705
+Kolkata,Metro,Vi,2023,19344
+Kolkata,Metro,Vi,2024,15001
+Madhya Pradesh,B,Airtel,2018,89939
+Madhya Pradesh,B,Airtel,2019,63872
+Madhya Pradesh,B,Airtel,2020,50084
+Madhya Pradesh,B,Airtel,2021,23840
+Madhya Pradesh,B,Airtel,2022,16863
+Madhya Pradesh,B,Airtel,2023,31698
+Madhya Pradesh,B,Airtel,2024,15738
+Madhya Pradesh,B,BSNL,2018,5465
+Madhya Pradesh,B,BSNL,2019,27128
+Madhya Pradesh,B,BSNL,2020,14299
+Madhya Pradesh,B,BSNL,2021,4550
+Madhya Pradesh,B,BSNL,2022,3872
+Madhya Pradesh,B,BSNL,2023,2887
+Madhya Pradesh,B,BSNL,2024,7541
+Madhya Pradesh,B,Jio,2018,593974
+Madhya Pradesh,B,Jio,2019,266508
+Madhya Pradesh,B,Jio,2020,185860
+Madhya Pradesh,B,Jio,2021,93885
+Madhya Pradesh,B,Jio,2022,86131
+Madhya Pradesh,B,Jio,2023,97187
+Madhya Pradesh,B,Jio,2024,73099
+Madhya Pradesh,B,Vi,2018,168857
+Madhya Pradesh,B,Vi,2019,59628
+Madhya Pradesh,B,Vi,2020,42025
+Madhya Pradesh,B,Vi,2021,28593
+Madhya Pradesh,B,Vi,2022,36293
+Madhya Pradesh,B,Vi,2023,20355
+Madhya Pradesh,B,Vi,2024,19129
+Maharashtra,A,Airtel,2018,132563
+Maharashtra,A,Airtel,2019,88703
+Maharashtra,A,Airtel,2020,151410
+Maharashtra,A,Airtel,2021,104385
+Maharashtra,A,Airtel,2022,42939
+Maharashtra,A,Airtel,2023,85957
+Maharashtra,A,Airtel,2024,49670
+Maharashtra,A,BSNL,2018,15073
+Maharashtra,A,BSNL,2019,53744
+Maharashtra,A,BSNL,2020,25633
+Maharashtra,A,BSNL,2021,14202
+Maharashtra,A,BSNL,2022,9637
+Maharashtra,A,BSNL,2023,8098
+Maharashtra,A,BSNL,2024,14766
+Maharashtra,A,Jio,2018,602449
+Maharashtra,A,Jio,2019,499507
+Maharashtra,A,Jio,2020,313086
+Maharashtra,A,Jio,2021,134990
+Maharashtra,A,Jio,2022,65614
+Maharashtra,A,Jio,2023,151440
+Maharashtra,A,Jio,2024,141895
+Maharashtra,A,Vi,2018,276712
+Maharashtra,A,Vi,2019,316621
+Maharashtra,A,Vi,2020,221909
+Maharashtra,A,Vi,2021,92716
+Maharashtra,A,Vi,2022,38554
+Maharashtra,A,Vi,2023,59229
+Maharashtra,A,Vi,2024,26112
+Mumbai,Metro,Airtel,2018,67646
+Mumbai,Metro,Airtel,2019,35134
+Mumbai,Metro,Airtel,2020,29385
+Mumbai,Metro,Airtel,2021,16483
+Mumbai,Metro,Airtel,2022,11332
+Mumbai,Metro,Airtel,2023,21030
+Mumbai,Metro,Airtel,2024,12826
+Mumbai,Metro,BSNL,2018,7
+Mumbai,Metro,BSNL,2019,22
+Mumbai,Metro,BSNL,2020,2
+Mumbai,Metro,BSNL,2021,18
+Mumbai,Metro,BSNL,2022,6
+Mumbai,Metro,Jio,2018,145445
+Mumbai,Metro,Jio,2019,126634
+Mumbai,Metro,Jio,2020,56012
+Mumbai,Metro,Jio,2021,51526
+Mumbai,Metro,Jio,2022,128385
+Mumbai,Metro,Jio,2023,134428
+Mumbai,Metro,Jio,2024,243041
+Mumbai,Metro,Vi,2018,67484
+Mumbai,Metro,Vi,2019,63864
+Mumbai,Metro,Vi,2020,39999
+Mumbai,Metro,Vi,2021,22938
+Mumbai,Metro,Vi,2022,12472
+Mumbai,Metro,Vi,2023,14406
+Mumbai,Metro,Vi,2024,7462
+North East,C,Airtel,2018,41733
+North East,C,Airtel,2019,27489
+North East,C,Airtel,2020,3827
+North East,C,Airtel,2021,3964
+North East,C,Airtel,2022,7875
+North East,C,Airtel,2023,11533
+North East,C,Airtel,2024,8104
+North East,C,BSNL,2018,320
+North East,C,BSNL,2019,365
+North East,C,BSNL,2020,267
+North East,C,BSNL,2021,210
+North East,C,BSNL,2022,1136
+North East,C,BSNL,2023,1007
+North East,C,BSNL,2024,1000
+North East,C,Jio,2018,70757
+North East,C,Jio,2019,59430
+North East,C,Jio,2020,15655
+North East,C,Jio,2021,3207
+North East,C,Jio,2022,7459
+North East,C,Jio,2023,10306
+North East,C,Jio,2024,14457
+North East,C,Vi,2018,14654
+North East,C,Vi,2019,7511
+North East,C,Vi,2020,4080
+North East,C,Vi,2021,1889
+North East,C,Vi,2022,1044
+North East,C,Vi,2023,1435
+North East,C,Vi,2024,1284
+Orissa,C,Airtel,2018,57655
+Orissa,C,Airtel,2019,30374
+Orissa,C,Airtel,2020,32983
+Orissa,C,Airtel,2021,15949
+Orissa,C,Airtel,2022,11332
+Orissa,C,Airtel,2023,27557
+Orissa,C,Airtel,2024,17544
+Orissa,C,BSNL,2018,80
+Orissa,C,BSNL,2019,88
+Orissa,C,BSNL,2020,62
+Orissa,C,BSNL,2021,54
+Orissa,C,BSNL,2022,1621
+Orissa,C,BSNL,2023,1039
+Orissa,C,BSNL,2024,4579
+Orissa,C,Jio,2018,265955
+Orissa,C,Jio,2019,192030
+Orissa,C,Jio,2020,115010
+Orissa,C,Jio,2021,71778
+Orissa,C,Jio,2022,73795
+Orissa,C,Jio,2023,71481
+Orissa,C,Jio,2024,55000
+Orissa,C,Vi,2018,30085
+Orissa,C,Vi,2019,6457
+Orissa,C,Vi,2020,6649
+Orissa,C,Vi,2021,4357
+Orissa,C,Vi,2022,2361
+Orissa,C,Vi,2023,2042
+Orissa,C,Vi,2024,2727
+Punjab,B,Airtel,2018,107900
+Punjab,B,Airtel,2019,77397
+Punjab,B,Airtel,2020,61137
+Punjab,B,Airtel,2021,27594
+Punjab,B,Airtel,2022,21256
+Punjab,B,Airtel,2023,32543
+Punjab,B,Airtel,2024,20686
+Punjab,B,BSNL,2018,177
+Punjab,B,BSNL,2019,152
+Punjab,B,BSNL,2020,58
+Punjab,B,BSNL,2021,1591
+Punjab,B,BSNL,2022,6439
+Punjab,B,BSNL,2023,8663
+Punjab,B,BSNL,2024,11344
+Punjab,B,Jio,2018,293530
+Punjab,B,Jio,2019,159456
+Punjab,B,Jio,2020,87240
+Punjab,B,Jio,2021,53213
+Punjab,B,Jio,2022,44512
+Punjab,B,Jio,2023,57347
+Punjab,B,Jio,2024,118249
+Punjab,B,Vi,2018,48025
+Punjab,B,Vi,2019,34438
+Punjab,B,Vi,2020,16262
+Punjab,B,Vi,2021,13352
+Punjab,B,Vi,2022,8491
+Punjab,B,Vi,2023,10724
+Punjab,B,Vi,2024,6251
+Rajasthan,B,Airtel,2018,117684
+Rajasthan,B,Airtel,2019,47448
+Rajasthan,B,Airtel,2020,67524
+Rajasthan,B,Airtel,2021,33503
+Rajasthan,B,Airtel,2022,21603
+Rajasthan,B,Airtel,2023,46248
+Rajasthan,B,Airtel,2024,31442
+Rajasthan,B,BSNL,2018,110
+Rajasthan,B,BSNL,2019,286
+Rajasthan,B,BSNL,2020,153
+Rajasthan,B,BSNL,2021,4843
+Rajasthan,B,BSNL,2022,13728
+Rajasthan,B,BSNL,2023,11117
+Rajasthan,B,BSNL,2024,11822
+Rajasthan,B,Jio,2018,422489
+Rajasthan,B,Jio,2019,220649
+Rajasthan,B,Jio,2020,168574
+Rajasthan,B,Jio,2021,94517
+Rajasthan,B,Jio,2022,53112
+Rajasthan,B,Jio,2023,113616
+Rajasthan,B,Jio,2024,57816
+Rajasthan,B,Vi,2018,72663
+Rajasthan,B,Vi,2019,48802
+Rajasthan,B,Vi,2020,18704
+Rajasthan,B,Vi,2021,18532
+Rajasthan,B,Vi,2022,12279
+Rajasthan,B,Vi,2023,16016
+Rajasthan,B,Vi,2024,10670
+Tamil Nadu,A,Airtel,2018,83801
+Tamil Nadu,A,Airtel,2019,72044
+Tamil Nadu,A,Airtel,2020,85362
+Tamil Nadu,A,Airtel,2021,61877
+Tamil Nadu,A,Airtel,2022,38112
+Tamil Nadu,A,Airtel,2023,48612
+Tamil Nadu,A,Airtel,2024,33327
+Tamil Nadu,A,BSNL,2018,22904
+Tamil Nadu,A,BSNL,2019,52533
+Tamil Nadu,A,BSNL,2020,26216
+Tamil Nadu,A,BSNL,2021,11587
+Tamil Nadu,A,BSNL,2022,8938
+Tamil Nadu,A,BSNL,2023,5081
+Tamil Nadu,A,BSNL,2024,9349
+Tamil Nadu,A,Jio,2018,304216
+Tamil Nadu,A,Jio,2019,224988
+Tamil Nadu,A,Jio,2020,129270
+Tamil Nadu,A,Jio,2021,106135
+Tamil Nadu,A,Jio,2022,73500
+Tamil Nadu,A,Jio,2023,162100
+Tamil Nadu,A,Jio,2024,102420
+Tamil Nadu,A,Vi,2018,95034
+Tamil Nadu,A,Vi,2019,81093
+Tamil Nadu,A,Vi,2020,45999
+Tamil Nadu,A,Vi,2021,32730
+Tamil Nadu,A,Vi,2022,17191
+Tamil Nadu,A,Vi,2023,25774
+Tamil Nadu,A,Vi,2024,12509
+UP East,B,Airtel,2018,284542
+UP East,B,Airtel,2019,235256
+UP East,B,Airtel,2020,236143
+UP East,B,Airtel,2021,77048
+UP East,B,Airtel,2022,54113
+UP East,B,Airtel,2023,89282
+UP East,B,Airtel,2024,42704
+UP East,B,BSNL,2018,109
+UP East,B,BSNL,2019,362
+UP East,B,BSNL,2020,123
+UP East,B,BSNL,2021,4743
+UP East,B,BSNL,2022,12413
+UP East,B,BSNL,2023,7291
+UP East,B,BSNL,2024,14604
+UP East,B,Jio,2018,596417
+UP East,B,Jio,2019,561567
+UP East,B,Jio,2020,319512
+UP East,B,Jio,2021,151315
+UP East,B,Jio,2022,93962
+UP East,B,Jio,2023,146842
+UP East,B,Jio,2024,101777
+UP East,B,Vi,2018,125678
+UP East,B,Vi,2019,137169
+UP East,B,Vi,2020,107523
+UP East,B,Vi,2021,48808
+UP East,B,Vi,2022,19718
+UP East,B,Vi,2023,22633
+UP East,B,Vi,2024,15280
+UP West,B,Airtel,2018,103314
+UP West,B,Airtel,2019,51110
+UP West,B,Airtel,2020,100788
+UP West,B,Airtel,2021,48661
+UP West,B,Airtel,2022,22175
+UP West,B,Airtel,2023,35553
+UP West,B,Airtel,2024,20252
+UP West,B,BSNL,2018,117
+UP West,B,BSNL,2019,231
+UP West,B,BSNL,2020,36
+UP West,B,BSNL,2021,3120
+UP West,B,BSNL,2022,9566
+UP West,B,BSNL,2023,5621
+UP West,B,BSNL,2024,10787
+UP West,B,Jio,2018,413659
+UP West,B,Jio,2019,261799
+UP West,B,Jio,2020,139672
+UP West,B,Jio,2021,110021
+UP West,B,Jio,2022,66839
+UP West,B,Jio,2023,78438
+UP West,B,Jio,2024,59947
+UP West,B,Vi,2018,123252
+UP West,B,Vi,2019,92635
+UP West,B,Vi,2020,54764
+UP West,B,Vi,2021,23758
+UP West,B,Vi,2022,9074
+UP West,B,Vi,2023,12869
+UP West,B,Vi,2024,7798
+West Bengal,B,Airtel,2018,79019
+West Bengal,B,Airtel,2019,48062
+West Bengal,B,Airtel,2020,41236
+West Bengal,B,Airtel,2021,19146
+West Bengal,B,Airtel,2022,13391
+West Bengal,B,Airtel,2023,28056
+West Bengal,B,Airtel,2024,22429
+West Bengal,B,BSNL,2018,146
+West Bengal,B,BSNL,2019,173
+West Bengal,B,BSNL,2020,105
+West Bengal,B,BSNL,2021,21
+West Bengal,B,BSNL,2022,2499
+West Bengal,B,BSNL,2023,2810
+West Bengal,B,BSNL,2024,4618
+West Bengal,B,Jio,2018,196666
+West Bengal,B,Jio,2019,107506
+West Bengal,B,Jio,2020,81272
+West Bengal,B,Jio,2021,33937
+West Bengal,B,Jio,2022,29584
+West Bengal,B,Jio,2023,39466
+West Bengal,B,Jio,2024,60913
+West Bengal,B,Vi,2018,42589
+West Bengal,B,Vi,2019,38256
+West Bengal,B,Vi,2020,33915
+West Bengal,B,Vi,2021,21840
+West Bengal,B,Vi,2022,10428
+West Bengal,B,Vi,2023,10700
+West Bengal,B,Vi,2024,5874

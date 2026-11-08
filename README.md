@@ -67,3 +67,34 @@ Numbers from the sample differ a little from the report, which uses all 54 milli
 ## Licence
 
 Data: [Government Open Data License – India](https://data.gov.in/government-open-data-license-india) (TRAI, DoT). Code: academic use.
+
+## Final report pipeline
+
+Scripts 11 to 16 produce every number, table, and figure in the final report. They read the Parquet files from script 04 and the TRAI table from script 06.
+
+```bash
+python3 scripts/11_dedup_sample.py <parquet_dir> data/eda_final          # drop 6.9% duplicates, threshold, 221,215-test sample
+python3 scripts/07_rq3_rq5_representation.py data/eda_final data/tables_final
+python3 scripts/12_final_stats.py data/eda_final data/eda_final data/tables_final      # RQ1, RQ2, RQ3b, RQ5
+python3 scripts/13_final_classifiers.py data/eda_final data/eda_final data/tables_final # RQ4 (about 5 min, CPU)
+python3 scripts/15_rq4c_auc_test.py data/tables_final
+python3 scripts/14_final_figures.py data/tables_final fig
+python3 scripts/16_export_model.py data/eda_final data/eda_final data/tables_final models
+```
+
+| Folder | Content |
+|---|---|
+| data/eda_final/ | de-duplication log, threshold, population counts, stratified analysis sample |
+| data/tables_final/ | all model outputs (CSV, JSON) used in the report |
+| models/ | deployed LightGBM poor-speed model (joblib) |
+| docs/ | datasheet, model card, RAI scorecard, workflow diagram (workflow.dot, workflow.png) |
+| app/ | Streamlit dashboard |
+
+## Dashboard
+
+```bash
+pip install -r requirements.txt
+streamlit run app/dashboard.py
+```
+
+Four tabs: speed by circle, who is measured, model fairness, and a poor-speed risk check. The model leans on provider identity, so use it for planning and audit, not to rank providers (see docs/model_card.md).
