@@ -1,43 +1,46 @@
 // End-to-end workflow of the Fair Mobile Data Service study.
 // Render: dot -Tpng -Gdpi=220 docs/workflow.dot -o fig/f30_workflow.png
 digraph G {
-  graph [rankdir=TB, fontname="Helvetica", fontsize=11, nodesep=0.25, ranksep=0.32, pad=0.15, newrank=true];
-  node  [fontname="Helvetica", fontsize=10, style="filled", color="#333333", penwidth=1.0];
+  graph [rankdir=TB, fontname="Helvetica", fontsize=11, nodesep=0.5, ranksep=0.45, pad=0.15, newrank=true];
+  node  [fontname="Helvetica", fontsize=15, style="filled", color="#333333", penwidth=1.0];
   edge  [color="#333333", arrowsize=0.7, penwidth=1.1, fontname="Helvetica"];
 
-  subgraph cluster_row1 { style=invis;
+  
     S1 [shape=cylinder, fillcolor="#FFFFFF", label=<<B>1. Data sources</B><BR/>MySpeed tests, data.gov.in API<BR/>(JSON, 54.0 million rows)<BR/>TRAI monthly PDFs (82 files)>];
-    S2 [shape=box, fillcolor="#E6E6E6", label=<<B>2. Data ingestion</B><BR/>Python download with resume<BR/>JSON to Parquet (277 files)<BR/>PDF tables to CSV<BR/><FONT POINT-SIZE="9">scripts 01, 02, 04, 06</FONT>>];
-    S3 [shape=box, fillcolor="#E6E6E6", label=<<B>3. Preprocessing</B><BR/>DuckDB on Parquet<BR/>window, provider merge, flags<BR/>de-duplication (6.9%)<BR/>stratified sample 221,215<BR/><FONT POINT-SIZE="9">scripts 05, 11</FONT>>];
-    S4 [shape=box, fillcolor="#E6E6E6", label=<<B>4. EDA</B><BR/>summary statistics<BR/>missingness, distributions<BR/>representation, coverage<BR/><FONT POINT-SIZE="9">scripts 05, 07, 09</FONT>>];
-  }
-  subgraph cluster_row2 { style=invis;
-    S5 [shape=box, fillcolor="#E6E6E6", label=<<B>5. Feature engineering</B><BR/>log speed, poor-speed label<BR/>log active subscribers (load)<BR/>signal + missing flag<BR/>one-hot, scaling, weights<BR/><FONT POINT-SIZE="9">common_final.py</FONT>>];
-    S6 [shape=box, fillcolor="#CFCFCF", label=<<B>6. Models</B><BR/>RQ1, RQ2: mixed models<BR/>RQ3, RQ5: chi-squared, Kruskal<BR/>RQ4: rule, logistic,<BR/>LightGBM, MLP<BR/><FONT POINT-SIZE="9">scripts 12, 13</FONT>>];
+    S2 [shape=box, fillcolor="#E6E6E6", label=<<B>2. Data ingestion</B><BR/>Python download with resume<BR/>JSON to Parquet (277 files)<BR/>PDF tables to CSV<BR/><FONT POINT-SIZE="12">scripts 01, 02, 04, 06</FONT>>];
+    S3 [shape=box, fillcolor="#E6E6E6", label=<<B>3. Preprocessing</B><BR/>DuckDB on Parquet<BR/>window, provider merge, flags<BR/>de-duplication (6.9%)<BR/>stratified sample 221,215<BR/><FONT POINT-SIZE="12">scripts 05, 11</FONT>>];
+    S4 [shape=box, fillcolor="#E6E6E6", label=<<B>4. EDA</B><BR/>summary statistics<BR/>missingness, distributions<BR/>representation, coverage<BR/><FONT POINT-SIZE="12">scripts 05, 07, 09</FONT>>];
+  
+    S5 [shape=box, fillcolor="#E6E6E6", label=<<B>5. Feature engineering</B><BR/>log speed, poor-speed label<BR/>log active subscribers (load)<BR/>signal + missing flag<BR/>one-hot, scaling, weights<BR/><FONT POINT-SIZE="12">common_final.py</FONT>>];
+    S6 [shape=box, fillcolor="#CFCFCF", label=<<B>6. Models</B><BR/>RQ1, RQ2: mixed models<BR/>RQ3, RQ5: chi-squared, Kruskal<BR/>RQ4: rule, logistic,<BR/>LightGBM, MLP<BR/><FONT POINT-SIZE="12">scripts 12, 13</FONT>>];
     S7 [shape=box, fillcolor="#CFCFCF", label=<<B>7. Evaluation</B><BR/>temporal split 2018–21 / 22 / 23–24<BR/>AUC, F1, recall, ROC, calibration<BR/>FNR gap, four-fifths, SHAP<BR/>bootstrap intervals>];
-    S8 [shape=box, fillcolor="#9E9E9E", fontcolor="#000000", label=<<B>8. Deployment</B><BR/>Streamlit dashboard<BR/>saved model (joblib)<BR/>datasheet, model card<BR/>RAI scorecard<BR/><FONT POINT-SIZE="9">app/, models/, docs/</FONT>>];
-  }
+    S8 [shape=box, fillcolor="#9E9E9E", fontcolor="#000000", label=<<B>8. Deployment</B><BR/>Streamlit dashboard<BR/>saved model (joblib)<BR/>datasheet, model card<BR/>RAI scorecard<BR/><FONT POINT-SIZE="12">app/, models/, docs/</FONT>>];
   U [shape=ellipse, fillcolor="#FFFFFF", label=<<B>Users</B><BR/>TRAI, DoT, Digital Bharat Nidhi,<BR/>operators, researchers>];
 
-  S1 -> S2 -> S3 -> S4;
-  S4 -> S5 [constraint=false];
-  S5 -> S6 -> S7 -> S8;
+  S1 -> S2;
+  S2 -> S3;
+  S3 -> S4 [constraint=false];
+  S4 -> S5;
+  S5 -> S6 [constraint=false];
+  S6 -> S7;
+  S7 -> S8 [constraint=false];
   S8 -> U;
-  S7 -> S5 [style=dashed, xlabel=< <FONT POINT-SIZE="9">re-weighting and tuning</FONT> >, constraint=false];
-  { rank=same; S1; S2; S3; S4; }
-  { rank=same; S5; S6; S7; S8; }
-  S1 -> S5 [style=invis];
-
-  LEG [shape=plaintext, style="", fontsize=9, label=<
+  S7 -> S5 [style=dashed, constraint=false];
+  S4 -> S3 [style=invis]; S8 -> S7 [style=invis];
+  { rank=same; S1; S2; }
+  { rank=same; S4; S3; }
+  { rank=same; S5; S6; }
+  { rank=same; S8; S7; }
+  S1 -> S4 [style=invis]; S4 -> S5 [style=invis]; S5 -> S8 [style=invis];
+  LEG [shape=plaintext, style="", fontsize=13, label=<
     <TABLE BORDER="1" COLOR="#888888" CELLBORDER="0" CELLSPACING="4" CELLPADDING="3">
-      <TR><TD COLSPAN="2"><B>Legend</B></TD></TR>
-      <TR><TD BORDER="1" BGCOLOR="#FFFFFF" WIDTH="22"> </TD><TD ALIGN="LEFT">Data store (cylinder)</TD></TR>
-      <TR><TD BORDER="1" BGCOLOR="#E6E6E6"> </TD><TD ALIGN="LEFT">Data step</TD></TR>
-      <TR><TD BORDER="1" BGCOLOR="#CFCFCF"> </TD><TD ALIGN="LEFT">Modelling step</TD></TR>
-      <TR><TD BORDER="1" BGCOLOR="#9E9E9E"> </TD><TD ALIGN="LEFT">Output for users</TD></TR>
-      <TR><TD>&#8594;</TD><TD ALIGN="LEFT">Data flow</TD></TR>
-      <TR><TD>- - &#8594;</TD><TD ALIGN="LEFT">Feedback loop</TD></TR>
-    </TABLE>>];
-  { rank=same; U; LEG; }
-  S5 -> LEG [style=invis];
+      <TR><TD ROWSPAN="2" VALIGN="TOP"><B>Legend:</B></TD>
+      <TD BORDER="1" BGCOLOR="#FFFFFF" WIDTH="22"> </TD><TD ALIGN="LEFT">Data store</TD>
+      <TD BORDER="1" BGCOLOR="#E6E6E6" WIDTH="22"> </TD><TD ALIGN="LEFT">Data step</TD>
+      <TD BORDER="1" BGCOLOR="#CFCFCF" WIDTH="22"> </TD><TD ALIGN="LEFT">Modelling step</TD></TR>
+      <TR><TD BORDER="1" BGCOLOR="#9E9E9E"> </TD><TD ALIGN="LEFT">Output for users</TD>
+      <TD>&#8594;</TD><TD ALIGN="LEFT">Data flow</TD>
+      <TD>- - &#8594;</TD><TD ALIGN="LEFT">Feedback loop: re-weighting and tuning</TD></TR></TABLE>>];
+  
+  U -> LEG [style=invis];
 }
